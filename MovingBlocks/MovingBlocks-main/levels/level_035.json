@@ -1,0 +1,103 @@
+{
+  "id": 35,
+  "grid": [
+    [
+      5,
+      5,
+      0,
+      0,
+      2,
+      2
+    ],
+    [
+      "t1",
+      "t2",
+      0,
+      0,
+      2,
+      2
+    ],
+    [
+      "t3",
+      "t4",
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "t5",
+      "t6",
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "pieces": [
+    {
+      "shape": "1x1",
+      "pos": "t1",
+      "rotation": 0,
+      "colorIndex": 1
+    },
+    {
+      "shape": "1x1",
+      "pos": "t2",
+      "rotation": 0,
+      "colorIndex": 1
+    },
+    {
+      "shape": "1x1",
+      "pos": "t3",
+      "rotation": 0,
+      "colorIndex": 4
+    },
+    {
+      "shape": "1x1",
+      "pos": "t4",
+      "rotation": 0,
+      "colorIndex": 4
+    },
+    {
+      "shape": "1x1",
+      "pos": "t5",
+      "rotation": 0,
+      "colorIndex": 1
+    },
+    {
+      "shape": "1x1",
+      "pos": "t6",
+      "rotation": 0,
+      "colorIndex": 1
+    }
+  ],
+  "directionPaths": [
+    {
+      "x": 3,
+      "y": 4,
+      "direction": 270
+    }
+  ],
+  "hints": [
+    1,
+    3,
+    0
+  ]
+}

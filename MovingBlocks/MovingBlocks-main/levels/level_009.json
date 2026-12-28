@@ -1,0 +1,95 @@
+{
+  "id": 9,
+  "grid": [
+    [
+      "t6",
+      0,
+      3,
+      0,
+      0,
+      3
+    ],
+    [
+      "t5",
+      0,
+      3,
+      -1,
+      0,
+      3
+    ],
+    [
+      "t4",
+      0,
+      3,
+      0,
+      0,
+      3
+    ],
+    [
+      "t3",
+      0,
+      0,
+      -1,
+      0,
+      0
+    ],
+    [
+      "t2",
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "t1",
+      0,
+      0,
+      -1,
+      0,
+      0
+    ]
+  ],
+  "pieces": [
+    {
+      "shape": "1x1",
+      "pos": "t1",
+      "rotation": 0,
+      "colorIndex": 2
+    },
+    {
+      "shape": "1x1",
+      "pos": "t2",
+      "rotation": 0,
+      "colorIndex": 2
+    },
+    {
+      "shape": "1x1",
+      "pos": "t3",
+      "rotation": 0,
+      "colorIndex": 2
+    },
+    {
+      "shape": "1x1",
+      "pos": "t4",
+      "rotation": 0,
+      "colorIndex": 2
+    },
+    {
+      "shape": "1x1",
+      "pos": "t5",
+      "rotation": 0,
+      "colorIndex": 2
+    },
+    {
+      "shape": "1x1",
+      "pos": "t6",
+      "rotation": 0,
+      "colorIndex": 2
+    }
+  ],
+  "hints": [
+    3,
+    0
+  ]
+}
