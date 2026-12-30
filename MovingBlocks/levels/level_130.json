@@ -52,7 +52,7 @@
   ],
   "pieces": [
     {
-      "shape": "1x2",
+      "shape": "1x1",
       "pos": "t1",
       "rotation": 0,
       "colorIndex": 4
@@ -64,12 +64,5 @@
       "colorIndex": 2
     }
    ],
-  "hints": [
-    1,
-    3,
-    0,
-    3,
-    1,
-    2
-  ]
+  "hints": []
 }
