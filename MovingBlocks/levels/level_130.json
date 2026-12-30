@@ -52,13 +52,13 @@
   ],
   "pieces": [
     {
-      "shape": "1x1",
+      "shape": "3x3",
       "pos": "t1",
       "rotation": 0,
       "colorIndex": 4
     },
     {
-      "shape": "1x1",
+      "shape": "2x3",
       "pos": "t2",
       "rotation": 0,
       "colorIndex": 2
