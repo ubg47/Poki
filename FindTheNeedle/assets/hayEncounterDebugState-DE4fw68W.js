@@ -1,0 +1,1 @@
+var e=new WeakMap,t=t=>e.get(t);function n(t,n){return e.set(t,n),()=>{e.get(t)===n&&e.delete(t)}}export{n,t};

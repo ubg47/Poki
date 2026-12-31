@@ -1,0 +1,1 @@
+import{A as e,D as t,T as n}from"./christmasHarvestPigment-GZL49UiB.js";var r=[...n,...t,...e],i=r.length,a=Math.ceil(i/3),o=e=>e?.85:1;function s(e){return e<n.length||e>=n.length+t.length?[1,.8,.53]:[1,.64,.3]}var c=.8;export{r as a,o as i,i as n,s as o,c as r,a as t};

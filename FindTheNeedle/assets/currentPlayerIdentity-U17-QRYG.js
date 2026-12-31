@@ -1,0 +1,1 @@
+function e(e){return e.accountStatus===`signed-in`?`account`:`guest`}async function t(t,n){if(!t.some(e=>e.isCurrentPlayer))return t;try{let r=e(await n());return t.map(e=>e.isCurrentPlayer?{...e,identityKind:r}:e)}catch{return t}}export{e as n,t};

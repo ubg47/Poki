@@ -1,0 +1,1 @@
+import{t as e}from"./surfaceHayConfig-CWmME5J1.js";var t={small:{label:`Small`,volume:.45},medium:{label:`Medium`,volume:1},big:{label:`Big`,volume:2}},n=Object.keys(t);function r(e){return e===`small`||e===`medium`||e===`big`}function i(n){let r=n?.round?.pile;return r?r.version===1?1:r.volumeScale:n?.run?t[n.run.pileSize].volume:e.volume}export{t as i,r as n,n as r,i as t};

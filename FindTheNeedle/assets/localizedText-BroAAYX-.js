@@ -1,0 +1,1 @@
+import{G as e,W as t}from"./index-aqVTIoZ0.js";var n=new WeakMap;function r(e,r){let a=n.get(e);if(!a){a={source:r},n.set(e,a);let o=a,s=t(()=>{i(e,o.source)});e.once(`destroy`,()=>{s(),n.delete(e)})}a.source=r,i(e,r)}function i(t,n){let r=t.element;if(!r)return;let i=e(n),a=r.font;a&&`updateTextures`in a&&a.updateTextures(i),r.text=i}export{r as t};

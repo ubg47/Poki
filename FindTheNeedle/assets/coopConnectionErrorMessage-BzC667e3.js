@@ -1,0 +1,1 @@
+import{i as e}from"./index-aqVTIoZ0.js";function t(t){return t instanceof e?`Room full`:t instanceof Error?t.message:typeof t==`string`&&t?t:`Unable to join multiplayer.`}export{t};

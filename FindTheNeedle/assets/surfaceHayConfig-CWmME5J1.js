@@ -1,0 +1,1 @@
+function e(e=typeof location>`u`?``:location.search){let t=new URLSearchParams(e),n=t.get(`hayPrototype`)===`heightfield`,r=t.get(`hayVolume`)===`4`?4:1;return{enabled:n,volume:r,storageSuffix:n?`_heightfield_v2_${r}`:r===4?`_hay_volume_4`:``}}var t=e();export{t};

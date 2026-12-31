@@ -1,0 +1,1 @@
+import{Gn as e,t}from"./index-aqVTIoZ0.js";var n={gameId:e.multiplayer.gameId,maxPlayers:e.multiplayer.capacity,lobbyCapacity:e.multiplayer.capacity,protocolVersion:e.multiplayer.protocolVersion,codeFormat:`short`,mode:e.multiplayer.lobbyMode+(t?`-test`:``)};export{n as t};
